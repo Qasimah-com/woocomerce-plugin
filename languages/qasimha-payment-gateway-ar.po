@@ -1,0 +1,403 @@
+# Arabic translation of Qasimha Payment Gateway.
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Qasimha Payment Gateway 0.1.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-09-25 12:00+0300\n"
+"PO-Revision-Date: 2026-09-25 12:00+0300\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=6; plural=(n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 && n%100<=99 ? 4 : 5);\n"
+"X-Domain: qasimha-payment-gateway\n"
+
+#: qasimha-payment-gateway.php:33
+msgid "Qasimha Payment Gateway is missing its vendor directory. Install the release zip, or run \"composer install --no-dev\" in the plugin directory."
+msgstr "بوابة الدفع قسّمها تفتقد مجلد vendor. ثبّت ملف الإصدار المضغوط، أو شغّل الأمر \"composer install --no-dev\" داخل مجلد الإضافة."
+
+#: src/Admin.php:47
+msgid "You are not allowed to do that."
+msgstr "ليست لديك صلاحية للقيام بذلك."
+
+#. translators: 1: sandbox or production, 2: number of orders
+#: src/Admin.php:71
+#, php-format
+msgid "Connected to the %1$s environment: %2$d orders are visible to this key."
+msgstr "تم الاتصال ببيئة %1$s: عدد الطلبات الظاهرة لهذا المفتاح %2$d."
+
+#: src/Admin.php:100
+msgid "Testing…"
+msgstr "جارٍ الاختبار…"
+
+#: src/Admin.php:101
+msgid "Connection failed:"
+msgstr "فشل الاتصال:"
+
+#: src/Admin.php:114
+msgid "Settings"
+msgstr "الإعدادات"
+
+#: src/Admin.php:134
+msgid "A saved Qasimha secret can no longer be decrypted because the site salts changed. Enter the keys again."
+msgstr "تعذّر فك تشفير أحد مفاتيح قسّمها المحفوظة لأن مفاتيح أمان الموقع تغيّرت. أدخل المفاتيح مرة أخرى."
+
+#. translators: %s: sandbox or production
+#: src/Admin.php:141
+#, php-format
+msgid "Qasimha is enabled but has no %s secret key, so it will not show at checkout."
+msgstr "قسّمها مفعّلة لكن لا يوجد مفتاح سري لبيئة %s، لذلك لن تظهر عند إتمام الشراء."
+
+#: src/Admin.php:146
+msgid "Qasimha only takes payments in Saudi riyals; with another store currency the method will not show at checkout."
+msgstr "تقبل قسّمها الدفع بالريال السعودي فقط؛ مع أي عملة أخرى للمتجر لن تظهر طريقة الدفع عند إتمام الشراء."
+
+#. translators: 1: API message, 2: API error code, 3: API request id
+#: src/Fulfilment.php:55
+#, php-format
+msgid "Qasimha fulfilment failed: %1$s (code %2$s, request %3$s)."
+msgstr "فشل إبلاغ قسّمها بتنفيذ الطلب: %1$s (الرمز %2$s، معرّف الطلب %3$s)."
+
+#. translators: 1: Qasimha order status, 2: API request id
+#: src/Fulfilment.php:80
+#, php-format
+msgid "Fulfilment reported to Qasimha (status %1$s, request %2$s)."
+msgstr "تم إبلاغ قسّمها بتنفيذ الطلب (الحالة %1$s، معرّف الطلب %2$s)."
+
+#. translators: 1: API message, 2: API error code, 3: API request id
+#: src/Fulfilment.php:120
+#, php-format
+msgid "Qasimha cancellation failed: %1$s (code %2$s, request %3$s)."
+msgstr "فشل الإلغاء لدى قسّمها: %1$s (الرمز %2$s، معرّف الطلب %3$s)."
+
+#. translators: 1: Qasimha order status, 2: API request id
+#: src/Fulfilment.php:143
+#, php-format
+msgid "Qasimha order cancelled (status %1$s, request %2$s)."
+msgstr "تم إلغاء طلب قسّمها (الحالة %1$s، معرّف الطلب %2$s)."
+
+#: src/Fulfilment.php:170
+msgid "This order has no Qasimha payment to refund."
+msgstr "لا يوجد في هذا الطلب دفعة عبر قسّمها يمكن استردادها."
+
+#: src/Fulfilment.php:173
+msgid "Enter a refund amount greater than zero."
+msgstr "أدخل مبلغ استرداد أكبر من صفر."
+
+#. translators: 1: refund amount (formatted), 2: API message, 3: API error code, 4: API request id
+#: src/Fulfilment.php:188
+#, php-format
+msgid "Qasimha refused a refund of %1$s: %2$s (code %3$s, request %4$s)."
+msgstr "رفضت قسّمها استرداد %1$s: %2$s (الرمز %3$s، معرّف الطلب %4$s)."
+
+#. translators: 1: refund amount (formatted), 2: total refunded so far (formatted), 3: Qasimha order status, 4: API request id
+#: src/Fulfilment.php:213
+#, php-format
+msgid "Refund of %1$s sent to Qasimha (refunded so far %2$s, status %3$s, request %4$s)."
+msgstr "تم إرسال استرداد بقيمة %1$s إلى قسّمها (المسترد حتى الآن %2$s، الحالة %3$s، معرّف الطلب %4$s)."
+
+#: src/Gateway.php:57
+msgid "Qasimha"
+msgstr "قسّمها"
+
+#: src/Gateway.php:58
+msgid "Lets shoppers split a purchase into interest-free instalments. Payment happens on the Qasimha hosted checkout; no card data touches your store."
+msgstr "تتيح للمتسوقين تقسيم مشترياتهم إلى دفعات بدون فوائد. يتم الدفع على صفحة إتمام الشراء المستضافة لدى قسّمها، ولا تمر أي بيانات بطاقات عبر متجرك."
+
+#: src/Gateway.php:83
+msgid "Enable/Disable"
+msgstr "تفعيل/تعطيل"
+
+#: src/Gateway.php:85
+msgid "Enable Qasimha"
+msgstr "تفعيل قسّمها"
+
+#: src/Gateway.php:89
+msgid "Environment"
+msgstr "البيئة"
+
+#: src/Gateway.php:93
+msgid "Sandbox (test keys)"
+msgstr "بيئة الاختبار (مفاتيح تجريبية)"
+
+#: src/Gateway.php:94
+msgid "Production (live keys)"
+msgstr "بيئة الإنتاج (مفاتيح حقيقية)"
+
+#: src/Gateway.php:97
+msgid "Sandbox orders are not real. Switch to production only with live keys from the Merchant Portal."
+msgstr "طلبات بيئة الاختبار ليست حقيقية. انتقل إلى بيئة الإنتاج فقط باستخدام المفاتيح الحقيقية من بوابة التاجر."
+
+#: src/Gateway.php:100
+msgid "Sandbox secret key"
+msgstr "المفتاح السري لبيئة الاختبار"
+
+#: src/Gateway.php:102
+msgid "Starts with sk_test_. Stored encrypted; leave blank to keep the saved key."
+msgstr "يبدأ بـ sk_test_. يُحفظ مشفّرًا؛ اتركه فارغًا للإبقاء على المفتاح المحفوظ."
+
+#: src/Gateway.php:105
+msgid "Production secret key"
+msgstr "المفتاح السري لبيئة الإنتاج"
+
+#: src/Gateway.php:107
+msgid "Starts with sk_live_. Stored encrypted; leave blank to keep the saved key."
+msgstr "يبدأ بـ sk_live_. يُحفظ مشفّرًا؛ اتركه فارغًا للإبقاء على المفتاح المحفوظ."
+
+#: src/Gateway.php:110
+msgid "Publishable key"
+msgstr "المفتاح العام"
+
+#: src/Gateway.php:112
+msgid "Starts with pk_test_ or pk_live_ and must match the environment. Used only by the on-site instalment widget."
+msgstr "يبدأ بـ pk_test_ أو pk_live_ ويجب أن يطابق البيئة. يُستخدم فقط في أداة عرض الأقساط داخل المتجر."
+
+#: src/Gateway.php:115
+msgid "Webhook secret"
+msgstr "سر الويب هوك"
+
+#. translators: %s: the webhook URL
+#: src/Gateway.php:119
+#, php-format
+msgid "From the Merchant Portal webhook settings. Set the webhook URL there to %s."
+msgstr "من إعدادات الويب هوك في بوابة التاجر. اضبط عنوان الويب هوك هناك على %s."
+
+#: src/Gateway.php:124
+msgid "Connection"
+msgstr "الاتصال"
+
+#: src/Gateway.php:126
+msgid "Save your changes first; the test uses the saved keys of the selected environment."
+msgstr "احفظ التغييرات أولًا؛ يستخدم الاختبار المفاتيح المحفوظة للبيئة المحددة."
+
+#: src/Gateway.php:129
+msgid "Title (English)"
+msgstr "العنوان (بالإنجليزية)"
+
+#: src/Gateway.php:134
+msgid "Shown at checkout when the shopper uses the store in English."
+msgstr "يظهر عند إتمام الشراء عندما يستخدم المتسوق المتجر باللغة الإنجليزية."
+
+#: src/Gateway.php:137
+msgid "Title (Arabic)"
+msgstr "العنوان (بالعربية)"
+
+#: src/Gateway.php:142
+msgid "Shown at checkout when the shopper uses the store in Arabic."
+msgstr "يظهر عند إتمام الشراء عندما يستخدم المتسوق المتجر باللغة العربية."
+
+#: src/Gateway.php:145
+msgid "Description (English)"
+msgstr "الوصف (بالإنجليزية)"
+
+#: src/Gateway.php:150
+msgid "Shown under the title at checkout, in English."
+msgstr "يظهر أسفل العنوان عند إتمام الشراء، بالإنجليزية."
+
+#: src/Gateway.php:153
+msgid "Description (Arabic)"
+msgstr "الوصف (بالعربية)"
+
+#: src/Gateway.php:158
+msgid "Shown under the title at checkout, in Arabic."
+msgstr "يظهر أسفل العنوان عند إتمام الشراء، بالعربية."
+
+#: src/Gateway.php:161
+msgid "Minimum order amount"
+msgstr "الحد الأدنى لقيمة الطلب"
+
+#: src/Gateway.php:166
+msgid "Hide Qasimha when the order total is below this amount. Leave blank for no minimum."
+msgstr "إخفاء قسّمها عندما يقل إجمالي الطلب عن هذا المبلغ. اتركه فارغًا لعدم تحديد حد أدنى."
+
+#: src/Gateway.php:169
+msgid "Maximum order amount"
+msgstr "الحد الأقصى لقيمة الطلب"
+
+#: src/Gateway.php:174
+msgid "Hide Qasimha when the order total is above this amount. Leave blank for no maximum."
+msgstr "إخفاء قسّمها عندما يزيد إجمالي الطلب عن هذا المبلغ. اتركه فارغًا لعدم تحديد حد أقصى."
+
+#: src/Gateway.php:177
+msgid "Product pages"
+msgstr "صفحات المنتجات"
+
+#: src/Gateway.php:179
+msgid "Show the instalment widget under the price"
+msgstr "عرض أداة الأقساط أسفل السعر"
+
+#: src/Gateway.php:183
+msgid "Cart page"
+msgstr "صفحة السلة"
+
+#: src/Gateway.php:185
+msgid "Show the instalment widget under the cart total"
+msgstr "عرض أداة الأقساط أسفل إجمالي السلة"
+
+#: src/Gateway.php:189
+msgid "Debug log"
+msgstr "سجل التشخيص"
+
+#: src/Gateway.php:191
+msgid "Write diagnostic entries to WooCommerce → Status → Logs (source \"qasimha\")"
+msgstr "كتابة سجلات تشخيصية في ووكومرس ← الحالة ← السجلات (المصدر \"qasimha\")"
+
+#: src/Gateway.php:193
+msgid "Errors are always logged. Keys and customer data are never written."
+msgstr "تُسجَّل الأخطاء دائمًا. لا تُكتب المفاتيح ولا بيانات العملاء أبدًا."
+
+#: src/Gateway.php:241
+msgid "Order not found."
+msgstr "الطلب غير موجود."
+
+#. translators: %s: sandbox or production
+#: src/Gateway.php:271
+#, php-format
+msgid "Qasimha is enabled but no %s secret key is saved, so the method will not show at checkout."
+msgstr "قسّمها مفعّلة لكن لم يُحفظ مفتاح سري لبيئة %s، لذلك لن تظهر طريقة الدفع عند إتمام الشراء."
+
+#: src/Gateway.php:278
+msgid "The publishable key does not match the selected environment (pk_test_ for sandbox, pk_live_ for production)."
+msgstr "المفتاح العام لا يطابق البيئة المحددة (pk_test_ لبيئة الاختبار، pk_live_ لبيئة الإنتاج)."
+
+#: src/Gateway.php:304
+msgid "Not set"
+msgstr "غير محدد"
+
+#: src/Gateway.php:306
+msgid "Saved value unreadable — enter it again"
+msgstr "تعذّرت قراءة القيمة المحفوظة — أدخلها مرة أخرى"
+
+#: src/Gateway.php:309
+#, php-format
+msgid "Saved: %s"
+msgstr "محفوظ: %s"
+
+#: src/Gateway.php:365
+msgid "The publishable key must look like pk_test_… or pk_live_… (letters and digits only)."
+msgstr "يجب أن يكون المفتاح العام بصيغة pk_test_… أو pk_live_… (أحرف وأرقام فقط)."
+
+#: src/Gateway.php:414
+msgid "Test connection"
+msgstr "اختبار الاتصال"
+
+#: src/Gateway.php:442
+msgid "Secrets cannot contain spaces."
+msgstr "لا يمكن أن تحتوي المفاتيح السرية على مسافات."
+
+#: src/Gateway.php:445
+msgid "The sandbox secret key must start with sk_test_."
+msgstr "يجب أن يبدأ المفتاح السري لبيئة الاختبار بـ sk_test_."
+
+#: src/Gateway.php:448
+msgid "The production secret key must start with sk_live_."
+msgstr "يجب أن يبدأ المفتاح السري لبيئة الإنتاج بـ sk_live_."
+
+#: src/Gateway.php:451
+msgid "Secret keys contain letters and digits only."
+msgstr "تتكوّن المفاتيح السرية من أحرف وأرقام فقط."
+
+#: src/Gateway.php:469
+msgid "Minimum and maximum amounts must be numbers."
+msgstr "يجب أن يكون الحد الأدنى والحد الأقصى أرقامًا."
+
+#: src/Messages.php:21
+msgid "Payment with Qasimha was not approved due to financial ineligibility. Please choose another payment method."
+msgstr "لم تتم الموافقة على الدفع عبر قسّمها لعدم الملائمة المالية. يرجى اختيار طريقة دفع أخرى."
+
+#: src/Messages.php:28
+msgid "Your Qasimha payment was not completed. Please try again or choose another payment method."
+msgstr "لم يكتمل الدفع عبر قسّمها. يرجى المحاولة مرة أخرى أو اختيار طريقة دفع أخرى."
+
+#: src/Messages.php:35
+msgid "You cancelled the Qasimha payment. Your cart has been kept."
+msgstr "لقد ألغيت الدفع عبر قسّمها. تم الاحتفاظ بسلتك."
+
+#: src/Messages.php:42
+msgid "Qasimha is not available right now. Please choose another payment method."
+msgstr "قسّمها غير متاحة حاليًا. يرجى اختيار طريقة دفع أخرى."
+
+#. translators: 1: return or webhook, 2: Qasimha order id, 3: order reference, 4: API request id
+#: src/OrderPayment.php:37
+#, php-format
+msgid "Payment confirmed by Qasimha via %1$s (Qasimha order %2$s, reference %3$s, request %4$s)."
+msgstr "أكدت قسّمها الدفع عبر %1$s (طلب قسّمها %2$s، المرجع %3$s، معرّف الطلب %4$s)."
+
+#. translators: %s: comma-separated field names
+#: src/PaymentProcessor.php:78
+#, php-format
+msgid "Qasimha refused the order before sending: %s."
+msgstr "رُفض الطلب قبل إرساله إلى قسّمها: %s."
+
+#. translators: 1: API error code, 2: API request id
+#: src/PaymentProcessor.php:98
+#, php-format
+msgid "Qasimha could not create the checkout session (code %1$s, request %2$s)."
+msgstr "تعذّر على قسّمها إنشاء جلسة الدفع (الرمز %1$s، معرّف الطلب %2$s)."
+
+#. translators: 1: Qasimha order id, 2: order reference, 3: API request id
+#: src/PaymentProcessor.php:124
+#, php-format
+msgid "Qasimha checkout session created (Qasimha order %1$s, reference %2$s, request %3$s)."
+msgstr "تم إنشاء جلسة دفع قسّمها (طلب قسّمها %1$s، المرجع %2$s، معرّف الطلب %3$s)."
+
+#. translators: 1: order reference, 2: Qasimha order id, 3: API request id
+#: src/PaymentProcessor.php:197
+#, php-format
+msgid "Qasimha already holds reference %1$s as order %2$s (request %3$s)."
+msgstr "المرجع %1$s مسجّل مسبقًا لدى قسّمها بالطلب %2$s (معرّف الطلب %3$s)."
+
+#. translators: 1: Qasimha order id, 2: order reference, 3: API request id
+#: src/PaymentProcessor.php:246
+#, php-format
+msgid "Qasimha declined the order (Qasimha order %1$s, reference %2$s, request %3$s)."
+msgstr "رفضت قسّمها الطلب (طلب قسّمها %1$s، المرجع %2$s، معرّف الطلب %3$s)."
+
+#: src/Plugin.php:222
+msgid "Qasimha Payment Gateway needs WooCommerce 8.0 or newer to be active."
+msgstr "تحتاج بوابة الدفع قسّمها إلى تفعيل ووكومرس 8.0 أو أحدث."
+
+#: src/ReturnHandler.php:68
+msgid "The shopper left the Qasimha checkout without paying."
+msgstr "غادر المتسوق صفحة دفع قسّمها دون إتمام الدفع."
+
+#. translators: 1: Qasimha order id, 2: API request id
+#: src/ReturnHandler.php:81
+#, php-format
+msgid "Qasimha declined the order (Qasimha order %1$s, request %2$s)."
+msgstr "رفضت قسّمها الطلب (طلب قسّمها %1$s، معرّف الطلب %2$s)."
+
+#. translators: %s: Qasimha order status, or "unknown"
+#: src/ReturnHandler.php:102
+#, php-format
+msgid "The shopper returned from Qasimha but the payment is not confirmed (status %s)."
+msgstr "عاد المتسوق من قسّمها لكن الدفع غير مؤكد (الحالة %s)."
+
+#: src/Settings.php:145
+msgid "Qasimha — pay in instalments"
+msgstr "قسّمها — ادفع بالتقسيط"
+
+#: src/Settings.php:152
+msgid "Split your purchase into interest-free monthly instalments. You will be redirected to Qasimha to complete the payment."
+msgstr "قسّم مشترياتك إلى دفعات شهرية بدون فوائد. سيتم تحويلك إلى قسّمها لإتمام الدفع."
+
+#. translators: 1: refunded amount (formatted), 2: Qasimha order id, 3: event id
+#: src/WebhookHandler.php:134
+#, php-format
+msgid "Qasimha reported a refund of %1$s on Qasimha order %2$s (event %3$s). Record a matching refund here if it was issued from the Merchant Portal."
+msgstr "أبلغت قسّمها عن استرداد بقيمة %1$s على طلب قسّمها %2$s (الحدث %3$s). سجّل استردادًا مطابقًا هنا إذا كان قد صدر من بوابة التاجر."
+
+#. translators: 1: Qasimha order id, 2: event id
+#: src/WebhookHandler.php:158
+#, php-format
+msgid "Qasimha declined the order (Qasimha order %1$s, event %2$s)."
+msgstr "رفضت قسّمها الطلب (طلب قسّمها %1$s، الحدث %2$s)."
+
+#. translators: 1: event type, 2: event id
+#: src/WebhookHandler.php:221
+#, php-format
+msgid "Cancelled because Qasimha sent %1$s (event %2$s)."
+msgstr "تم الإلغاء لأن قسّمها أرسلت %1$s (الحدث %2$s)."

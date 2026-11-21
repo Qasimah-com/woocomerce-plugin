@@ -1,0 +1,13 @@
+.git
+.gitignore
+.distignore
+.phpunit.cache
+bin
+build
+dev
+tests
+phpcs.xml.dist
+phpunit.xml.dist
+composer.lock
+README.md
+REVIEW.md
