@@ -7,7 +7,7 @@
     "require": {
         "php": ">=8.1",
         "ext-json": "*",
-        "qasimha/php-sdk": "*"
+        "qasimha/sdk": "*"
     },
     "require-dev": {
         "dealerdirect/phpcodesniffer-composer-installer": "^1.0",
@@ -23,7 +23,7 @@
             "url": "../../sdks/php",
             "options": {
                 "symlink": false,
-                "versions": { "qasimha/php-sdk": "0.1.0" }
+                "versions": { "qasimha/sdk": "0.1.0" }
             }
         }
     ],

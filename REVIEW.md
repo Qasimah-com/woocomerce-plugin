@@ -8,7 +8,7 @@ requirements every Qasimha package meets are in `../../SECURITY.md`.
 
 | Requirement | How it is met |
 |---|---|
-| GPL-compatible license | `LICENSE` is GPL-2.0-or-later; the plugin header and `readme.txt` say so. The bundled SDK (`vendor/qasimha/php-sdk`) and widget are MIT, which is GPL-compatible. The license choice is specific to this plugin (README, "License"). |
+| GPL-compatible license | `LICENSE` is GPL-2.0-or-later; the plugin header and `readme.txt` say so. The bundled SDK (`vendor/qasimha/sdk`) and widget are MIT, which is GPL-compatible. The license choice is specific to this plugin (README, "License"). |
 | No remote code / no remote scripts | The widget bundle is shipped in `assets/js/qasimha-widget.js`; the blocks script and the admin script are plain files. Nothing is loaded from a remote host; the only outbound traffic is the API calls made by the SDK and the widget's plan lookup. |
 | Third-party service disclosure | `readme.txt`, "Third-party services": what is sent (order lines, totals, billing name/phone/email, shipping address, return URLs; the displayed amount and publishable key from the widget), to which hosts, and where the terms and privacy policy are. Before submission, add the terms-of-service and privacy-policy links there; the repository's hygiene check forbids hostnames in this file, so they are not in the source tree. |
 | Sanitise input, escape output, prepare queries | Every `$_GET`/`$_SERVER` read goes through `wp_unslash` + `sanitize_*` (`Plugin::webhook_headers()`, `Admin::enqueue()`, `ReturnHandler::handle()`). Every echo is escaped or passes `wp_kses` with an allow-list (`Widget::allowed_html()`). The one direct query (`uninstall.php`) uses `$wpdb->prepare()` and `esc_like()`. PHPCS with `WordPress-Extra` + `WooCommerce-Core` is clean; the exclusions are listed below. |
@@ -64,7 +64,7 @@ requirements every Qasimha package meets are in `../../SECURITY.md`.
 | PHPUnit 10 (`composer test`, PHP 8.1) | `OK (125 tests, 481 assertions)` |
 | PHPCS (`composer cs`: WordPress-Extra + WooCommerce-Core + PHPCompatibilityWP, `testVersion 8.1-`) | 22 files, 0 errors, 0 warnings |
 | `php -l` on every PHP file (PHP 8.1) | 41 files, no syntax errors |
-| Release zip (built as in README, "Install") | `qasimha-payment-gateway.zip`, production `vendor/` only (`psr/*`, `qasimha/php-sdk`) |
+| Release zip (built as in README, "Install") | `qasimha-payment-gateway.zip`, production `vendor/` only (`psr/*`, `qasimha/sdk`) |
 | Activation on a disposable store (`dev/install.sh`, WordPress 7.1.2, WooCommerce 11.1.2, PHP 8.2) | plugin active; gateway class and SDK class loaded; gateway `qasimha` registered; settings page renders; webhook URL `/?wc-api=qasimha_webhook` |
 | Hostnames and amounts | No hostname other than the two API hosts; no currency code or word next to an amount |
 
