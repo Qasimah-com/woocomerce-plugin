@@ -59,7 +59,7 @@ final class OrderMapperTest extends PluginTestCase
         self::assertSame('SAR', $body['currencyCode']);
         self::assertSame('SA', $body['countryCode']);
         self::assertSame('Demo Store - order 1001', $body['description']);
-        self::assertSame('pay_by_instalments', $body['paymentType']);
+        self::assertArrayNotHasKey('paymentType', $body);
         self::assertSame(4, $body['instalments']);
         self::assertSame([
             'firstName' => 'Noura',
